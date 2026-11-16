@@ -6,12 +6,12 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=srseiiportal
-PKG_VERSION:=1.0.0
+PKG_VERSION:=1.0.2
 PKG_RELEASE:=1
 
 PKG_SOURCE_PROTO:=git
 PKG_SOURCE_URL:=https://github.com/RalfMende/SRSEIIPortal.git
-PKG_SOURCE_VERSION:=v1.0.0
+PKG_SOURCE_VERSION:=v1.0.2
 
 PKG_BUILD_PARALLEL:=1
 
